@@ -7,7 +7,7 @@ Starting in v1.0.0, OpenSCAD for VS Code has the ability to customize file name 
 | Configuration | Description |
 | ------------- | ----------- |
 | `openscad.export.exportNameFormat` | Specifies the file name in quick exports and save dialogs.|
-| `openscad.export.skipSaveDialog` | When enabled, the standard action of **Export Model** will automatically export a file based on the configuration `openscad.export.exportNameFormat` without a save dialogue. <br> Note: that when this option is enabled, the save dialogue can still be opened by `alt + clicking` the **Export Model** button. Also, the save dialogue can always be accessed by running **Export Model with Save Dialogue** through the command palette. |
+| `openscad.export.skipSaveDialog` | When enabled, the standard action of **Export Model** will automatically export a file based on the configuration `openscad.export.exportNameFormat` without a save dialog. <br> Note: that when this option is enabled, the save dialog can still be opened by `alt + clicking` the **Export Model** button. Also, the save dialog can always be accessed by running **Export Model with Save Dialog** through the command palette. |
 | `openscad.export.saveDialogExportNameFormat` | Behaves like`openscad.export.exportNameFormat` but only for save dialogs. Empty by default and falls back to`openscad.export.exportNameFormat`. This is useful if you want to use a different exportNameFormat for quick exporting than in save dialogs. |
 
 > Note: Prior to v1.3.0, these settings had different names. (See [#58](https://github.com/Antyos/vscode-openscad/pull/58) for more details).
