@@ -1,4 +1,4 @@
-# Configuring Export Name Formatting
+# Configuring Export Name Format
 
 Starting in v1.0.0, OpenSCAD for VS Code has the ability to customize file name when exporting by changing the `openscad.export.exportNameFormat` configuration.
 
