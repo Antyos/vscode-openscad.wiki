@@ -53,6 +53,8 @@ The first time `myModel.scad` is exported to a `stl` file, it would be named: `m
 
 ## Date formatting
 
+> New in v1.3.0
+
 The `${date}` variable can be used to include the current date in the file export. By default, this is in ISO 8601 format, e.g., `2023-12-31`, but can be customized by specifying `${date:FORMAT}`, where the format uses [Luxon tokens](https://moment.github.io/luxon/#/formatting?id=table-of-tokens).
 
 ### Examples
@@ -75,7 +77,9 @@ Where the file `myModel.scad` would be exported as `myModel_Dec 31, 2023.stl`.
 
 ## File-Level Configuration
 
-Starting in v1.3.0, `openscad.export.exportNameFormat` can be specified on a per-file basis. To enable this, simply add a comment in your `.scad` file:
+> New in v.1.3.0
+
+`openscad.export.exportNameFormat` can be specified on a per-file basis. To enable this, simply add a comment in your `.scad` file:
 
 ```scad
 // exportNameFormat=${fileBasenameNoExtension} with_a_custom_format.${exportExtension}
